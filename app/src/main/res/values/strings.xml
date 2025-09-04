@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">My Profile</string>
+    <string name="prodi">Program Studi :</string>
+    <string name="prodi_content">Teknologi Rekayasa Perangkat Lunak</string>
+    <string name="nama">Nama :</string>
+    <string name="nama_content">Rua Adelia</string>
+    <string name="nim">NIM :</string>
+    <string name="domisili">Asal daerah :</string>
+    <string name="nim_content">24/544411/SV/25413</string>
+    <string name="domisili_content">Sumatera Selatan</string>
+    <string name="linkedin">Rua Adelia</string>
+    <string name="hobi">Hobi :</string>
+    <string name="hobi_content">Membaca buku dan menonton film</string>
+    <string name="quote">\"It\'s never too late to be what you might have been\" -George Eliot</string>
+    <string name="btn_next">Selanjutnya</string>
+</resources>
